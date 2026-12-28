@@ -1017,7 +1017,10 @@ button:empty {
   box-shadow: none;
 }
 
-/* --- Primary / submit ("Check It!") — filled Milton blue ----------------- */
+/* --- Primary / submit ("Check It!") — filled Milton blue -----------------
+   Codio's submit button is .codio-button.codio-button-type-assessment with a
+   <span> label inside (color inherits, so the label follows the button). */
+.codio-button-type-assessment,
 button[type="submit"],
 input[type="submit"],
 button[class*="submit"],
@@ -1029,6 +1032,7 @@ button[class*="action"],
   background: var(--blue-800);
   border-color: var(--blue-800);
 }
+.codio-button-type-assessment:hover,
 button[type="submit"]:hover,
 input[type="submit"]:hover,
 button[class*="submit"]:hover,
@@ -1041,7 +1045,10 @@ button[class*="action"]:hover,
   color: #fff;
 }
 
-/* --- Disabled (e.g. "Check It!" before an answer is typed) ---------------- */
+/* --- Disabled (e.g. "Check It!" before an answer is typed) ----------------
+   Codio marks disabled with the .codio-button-disabled class (kept after the
+   primary rule + !important so a disabled "Check It!" reads muted, not blue). */
+.codio-button-disabled,
 button:disabled,
 button[disabled],
 .btn:disabled,
